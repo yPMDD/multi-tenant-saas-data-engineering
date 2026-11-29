@@ -1,0 +1,7 @@
+NAME                           IMAGE                                                                     COMMAND                  SERVICE          CREATED          STATUS          PORTS
+saas-jalon1-jupyter-1          sha256:c48f08573190ef4425e8cf363512f945e213f497c133cf2211a25556d92661c6   "tini -- jupyter lab…"   jupyter          2 minutes ago    Up 2 minutes    127.0.0.1:4040->4040/tcp, 127.0.0.1:8888->8888/tcp
+saas-jalon1-kafka-1            apache/kafka:3.9.1                                                        "/__cacert_entrypoin…"   kafka            38 seconds ago   Up 36 seconds   9092/tcp
+saas-jalon1-minio-1            sha256:f00bc90f2949b8158beef84977ef3bbd3bddb84eb3ddf8b393ddfd4bc0a5ae88   "minio server /data …"   minio            2 minutes ago    Up 2 minutes    127.0.0.1:9001->9001/tcp
+saas-jalon1-spark-master-1     sha256:c48f08573190ef4425e8cf363512f945e213f497c133cf2211a25556d92661c6   "tini -- /opt/spark/…"   spark-master     2 minutes ago    Up 2 minutes    127.0.0.1:8080->8080/tcp
+saas-jalon1-spark-worker-1-1   sha256:c48f08573190ef4425e8cf363512f945e213f497c133cf2211a25556d92661c6   "tini -- /opt/spark/…"   spark-worker-1   2 minutes ago    Up 2 minutes
+saas-jalon1-spark-worker-2-1   sha256:c48f08573190ef4425e8cf363512f945e213f497c133cf2211a25556d92661c6   "tini -- /opt/spark/…"   spark-worker-2   2 minutes ago    Up 2 minutes

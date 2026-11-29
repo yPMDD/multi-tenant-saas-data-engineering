@@ -1,0 +1,24 @@
+{
+  "evenements": 50000,
+  "sha256": "24a099385d26f74ba8f2a2a0869601e62a29c93930095bd7e504ba1e2e339bc6",
+  "doublons_order_id_status": 1038,
+  "livraisons": 15672,
+  "livraisons_uniques": 15354,
+  "ca_evenements": "2338884.0",
+  "ca_livraisons_uniques": "2290108.0",
+  "surplus_doublons_mad": "48776.0",
+  "categories": 44,
+  "controle_parquet": 50000,
+  "villes": [
+    "Casablanca",
+    "Marrakech",
+    "Rabat",
+    "Tanger"
+  ],
+  "lignes_par_ville": {
+    "Casablanca": 22111,
+    "Marrakech": 9020,
+    "Rabat": 11477,
+    "Tanger": 7392
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "evenements": 50000,
+  "villes": [
+    {
+      "ville": "Casablanca",
+      "ca_mad": "1024399.5",
+      "livraisons": 6917,
+      "panier_moyen_mad": "148.10"
+    },
+    {
+      "ville": "Marrakech",
+      "ca_mad": "416270.0",
+      "livraisons": 2863,
+      "panier_moyen_mad": "145.40"
+    },
+    {
+      "ville": "Rabat",
+      "ca_mad": "552112.0",
+      "livraisons": 3602,
+      "panier_moyen_mad": "153.28"
+    },
+    {
+      "ville": "Tanger",
+      "ca_mad": "346102.5",
+      "livraisons": 2290,
+      "panier_moyen_mad": "151.14"
+    }
+  ],
+  "top5": [
+    [
+      "R-157",
+      588
+    ],
+    [
+      "R-188",
+      362
+    ],
+    [
+      "R-013",
+      291
+    ],
+    [
+      "R-147",
+      249
+    ],
+    [
+      "R-012",
+      248
+    ]
+  ],
+  "secondes": [
+    0.7318963569999823,
+    0.6431564699998944,
+    0.7160967040000514
+  ]
+}

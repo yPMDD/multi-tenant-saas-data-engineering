@@ -1,7 +1,14 @@
 name: saas-jalon1
 x-spark: &spark
   image: saas-jalon1-spark:3.5.7
-  build: .
+  build:
+    context: .
+    target: spark
+x-minio: &minio
+  image: saas-jalon1-minio:2025.10.15
+  build:
+    context: .
+    target: minio
 services:
   spark-master:
     <<: *spark
@@ -24,10 +31,10 @@ services:
       KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
       KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
-      KAFKA_LOG_DIRS: /tmp/kraft-combined-logs
-    volumes: ["kafka-data:/tmp/kraft-combined-logs"]
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    volumes: ["kafka-data:/var/lib/kafka/data"]
   minio:
-    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    <<: *minio
     command: ["server", "/data", "--console-address", ":9001"]
     environment: &minio-env
       MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Configurer .env}
@@ -35,14 +42,18 @@ services:
     volumes: ["minio-data:/data"]
     ports: ["127.0.0.1:9001:9001"]
   mc:
-    image: minio/mc:RELEASE.2025-04-16T18-13-26Z
+    <<: *minio
     depends_on: [minio]
     environment: *minio-env
     volumes: ["./data:/inputs:ro"]
     entrypoint: ["/bin/sh", "-ec"]
     command:
       - |
-        until mc alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD"; do sleep 2; done
+        for i in $$(seq 1 30); do
+          if mc alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD" && mc ready local; then break; fi
+          sleep 2
+        done
+        mc ready local
         mc mb --ignore-existing local/lake
         mc cp /inputs/orders_history.jsonl local/lake/bronze/history/orders_history.jsonl
         mc cp /inputs/restaurants.json local/lake/reference/restaurants.json

@@ -23,6 +23,7 @@ def start(name):
         for key, value in {
             "fs.s3a.endpoint": os.environ.get("S3_ENDPOINT", "http://minio:9000"),
             "fs.s3a.path.style.access": "true",
+            "fs.s3a.fast.upload.buffer": "bytebuffer",
             "fs.s3a.connection.ssl.enabled": "false",
             "fs.s3a.access.key": os.environ["MINIO_ROOT_USER"],
             "fs.s3a.secret.key": os.environ["MINIO_ROOT_PASSWORD"],

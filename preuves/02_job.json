@@ -1,0 +1,26 @@
+{
+  "jobId": 4,
+  "name": "collect at /tmp/ipykernel_1124/1539039049.py:7",
+  "description": "Chiffre d'affaires par ville (RDD)",
+  "submissionTime": "2026-11-29T21:17:09.633GMT",
+  "completionTime": "2026-11-29T21:17:10.300GMT",
+  "stageIds": [
+    7,
+    8
+  ],
+  "jobGroup": "CA_RDD",
+  "jobTags": [],
+  "status": "SUCCEEDED",
+  "numTasks": 4,
+  "numActiveTasks": 0,
+  "numCompletedTasks": 4,
+  "numSkippedTasks": 0,
+  "numFailedTasks": 0,
+  "numKilledTasks": 0,
+  "numCompletedIndices": 4,
+  "numActiveStages": 0,
+  "numCompletedStages": 2,
+  "numSkippedStages": 0,
+  "numFailedStages": 0,
+  "killedTasksSummary": {}
+}

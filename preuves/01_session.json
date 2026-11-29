@@ -1,0 +1,8 @@
+{
+  "version": "3.5.7",
+  "master": "spark://spark-master:7077",
+  "application": "Jalon 1 - Cluster",
+  "parallelisme_par_defaut": 2,
+  "application_id": "app-20261129211643-0003",
+  "somme_test": 10
+}

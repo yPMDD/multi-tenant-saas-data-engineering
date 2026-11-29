@@ -1,3 +1,5 @@
 *
 !Dockerfile
+!docker/
+!docker/install_minio.py
 

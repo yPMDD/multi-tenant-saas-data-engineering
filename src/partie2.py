@@ -19,7 +19,7 @@ def add_pairs(left, right):
 pairs = delivered.map(lambda e: (e["city"], (Decimal(str(e["amount_mad"])), 1)))
 totals = pairs.reduceByKey(add_pairs)
 def collect_metrics():
-    return sorted(totals.collect())
+    return sorted(pairs.reduceByKey(add_pairs).collect())
 
 collect_metrics()  # Préchauffage
 times = []

@@ -1,0 +1,266 @@
+[
+  {
+    "city": "Casablanca",
+    "category": "asiatique",
+    "ca_mad": "59906.00",
+    "n": 347
+  },
+  {
+    "city": "Casablanca",
+    "category": "burger",
+    "ca_mad": "189621.00",
+    "n": 1273
+  },
+  {
+    "city": "Casablanca",
+    "category": "healthy",
+    "ca_mad": "41292.50",
+    "n": 257
+  },
+  {
+    "city": "Casablanca",
+    "category": "inconnue",
+    "ca_mad": "2151.00",
+    "n": 15
+  },
+  {
+    "city": "Casablanca",
+    "category": "marocain",
+    "ca_mad": "192297.50",
+    "n": 1266
+  },
+  {
+    "city": "Casablanca",
+    "category": "patisserie",
+    "ca_mad": "26992.50",
+    "n": 360
+  },
+  {
+    "city": "Casablanca",
+    "category": "pizza",
+    "ca_mad": "159425.50",
+    "n": 975
+  },
+  {
+    "city": "Casablanca",
+    "category": "poulet",
+    "ca_mad": "64500.00",
+    "n": 457
+  },
+  {
+    "city": "Casablanca",
+    "category": "sandwich",
+    "ca_mad": "51923.00",
+    "n": 594
+  },
+  {
+    "city": "Casablanca",
+    "category": "sushi",
+    "ca_mad": "145973.50",
+    "n": 662
+  },
+  {
+    "city": "Casablanca",
+    "category": "tacos",
+    "ca_mad": "90317.00",
+    "n": 711
+  },
+  {
+    "city": "Marrakech",
+    "category": "asiatique",
+    "ca_mad": "21405.50",
+    "n": 115
+  },
+  {
+    "city": "Marrakech",
+    "category": "burger",
+    "ca_mad": "36502.50",
+    "n": 238
+  },
+  {
+    "city": "Marrakech",
+    "category": "healthy",
+    "ca_mad": "29650.00",
+    "n": 178
+  },
+  {
+    "city": "Marrakech",
+    "category": "inconnue",
+    "ca_mad": "1451.00",
+    "n": 11
+  },
+  {
+    "city": "Marrakech",
+    "category": "marocain",
+    "ca_mad": "47717.00",
+    "n": 312
+  },
+  {
+    "city": "Marrakech",
+    "category": "patisserie",
+    "ca_mad": "9366.00",
+    "n": 121
+  },
+  {
+    "city": "Marrakech",
+    "category": "pizza",
+    "ca_mad": "65499.00",
+    "n": 396
+  },
+  {
+    "city": "Marrakech",
+    "category": "poulet",
+    "ca_mad": "68122.50",
+    "n": 497
+  },
+  {
+    "city": "Marrakech",
+    "category": "sandwich",
+    "ca_mad": "23945.00",
+    "n": 265
+  },
+  {
+    "city": "Marrakech",
+    "category": "sushi",
+    "ca_mad": "56012.00",
+    "n": 234
+  },
+  {
+    "city": "Marrakech",
+    "category": "tacos",
+    "ca_mad": "56599.50",
+    "n": 496
+  },
+  {
+    "city": "Rabat",
+    "category": "asiatique",
+    "ca_mad": "67068.50",
+    "n": 354
+  },
+  {
+    "city": "Rabat",
+    "category": "burger",
+    "ca_mad": "112689.50",
+    "n": 699
+  },
+  {
+    "city": "Rabat",
+    "category": "healthy",
+    "ca_mad": "31231.50",
+    "n": 176
+  },
+  {
+    "city": "Rabat",
+    "category": "inconnue",
+    "ca_mad": "1993.00",
+    "n": 9
+  },
+  {
+    "city": "Rabat",
+    "category": "marocain",
+    "ca_mad": "83524.00",
+    "n": 542
+  },
+  {
+    "city": "Rabat",
+    "category": "patisserie",
+    "ca_mad": "4511.00",
+    "n": 62
+  },
+  {
+    "city": "Rabat",
+    "category": "pizza",
+    "ca_mad": "93258.00",
+    "n": 570
+  },
+  {
+    "city": "Rabat",
+    "category": "poulet",
+    "ca_mad": "34599.00",
+    "n": 267
+  },
+  {
+    "city": "Rabat",
+    "category": "sandwich",
+    "ca_mad": "25118.00",
+    "n": 284
+  },
+  {
+    "city": "Rabat",
+    "category": "sushi",
+    "ca_mad": "33585.00",
+    "n": 142
+  },
+  {
+    "city": "Rabat",
+    "category": "tacos",
+    "ca_mad": "64534.50",
+    "n": 497
+  },
+  {
+    "city": "Tanger",
+    "category": "asiatique",
+    "ca_mad": "17271.50",
+    "n": 99
+  },
+  {
+    "city": "Tanger",
+    "category": "burger",
+    "ca_mad": "26682.50",
+    "n": 168
+  },
+  {
+    "city": "Tanger",
+    "category": "healthy",
+    "ca_mad": "28827.50",
+    "n": 183
+  },
+  {
+    "city": "Tanger",
+    "category": "inconnue",
+    "ca_mad": "829.50",
+    "n": 6
+  },
+  {
+    "city": "Tanger",
+    "category": "marocain",
+    "ca_mad": "28649.00",
+    "n": 199
+  },
+  {
+    "city": "Tanger",
+    "category": "patisserie",
+    "ca_mad": "10621.00",
+    "n": 147
+  },
+  {
+    "city": "Tanger",
+    "category": "pizza",
+    "ca_mad": "98857.50",
+    "n": 583
+  },
+  {
+    "city": "Tanger",
+    "category": "poulet",
+    "ca_mad": "49612.00",
+    "n": 351
+  },
+  {
+    "city": "Tanger",
+    "category": "sandwich",
+    "ca_mad": "7535.00",
+    "n": 90
+  },
+  {
+    "city": "Tanger",
+    "category": "sushi",
+    "ca_mad": "39078.00",
+    "n": 168
+  },
+  {
+    "city": "Tanger",
+    "category": "tacos",
+    "ca_mad": "38139.00",
+    "n": 296
+  }
+]

@@ -27,21 +27,21 @@ order_count = orders.count()
 assert order_count == 50000
 
 # %% Comparaison des villes sur les mêmes lignes et sans cache applicatif
-def measure(query):
-    query.collect()
+def measure(build_query):
+    build_query().collect()
     seconds = []
     for _ in range(3):
         start_time = perf_counter()
-        result = query.collect()
+        result = build_query().collect()
         seconds.append(perf_counter() - start_time)
     return result, seconds
 
 def city_amounts(rows):
     return {r.city: r.ca_mad for r in rows}
 
-cities = delivered.groupBy("city").agg(F.sum("amount_mad").alias("ca_mad"), F.count("*").alias("n"))
+cities = lambda: delivered.groupBy("city").agg(F.sum("amount_mad").alias("ca_mad"), F.count("*").alias("n"))
 orders.createOrReplaceTempView("commandes")
-sql = spark.sql("""SELECT city, SUM(amount_mad) AS ca_mad, COUNT(*) AS n
+sql = lambda: spark.sql("""SELECT city, SUM(amount_mad) AS ca_mad, COUNT(*) AS n
                    FROM commandes WHERE status = 'DELIVERED' GROUP BY city""")
 sc.setJobGroup("CA_DF", "Chiffre d'affaires par ville (DataFrame)")
 df_rows, df_times = measure(cities)
@@ -89,8 +89,8 @@ for r in boundary.select(km, native.alias("n"), band_udf(km).alias("u")).collect
 def histogram(column):
     return orders.select(column.alias("bande")).groupBy("bande").count()
 
-py_bands, py_times = measure(histogram(band_udf(km)))
-native_bands, native_times = measure(histogram(native))
+py_bands, py_times = measure(lambda: histogram(band_udf(km)))
+native_bands, native_times = measure(lambda: histogram(native))
 assert {r.bande: r["count"] for r in py_bands} == {r.bande: r["count"] for r in native_bands}
 
 # %% Silver : une ligne par événement, partitionnée par ville
